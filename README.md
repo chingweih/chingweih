@@ -1,3 +1,5 @@
-Hi, I'm **Ethan Huang（黃靖緯）**. Data engineer, occasional journalist, and the one who makes the charts move. Political science taught me that every dataset is somebody's decision.
+Hi, I'm **Ethan Huang（黃靖緯）**. 
 
-Check out my projects [here](https://ethanhuang.me/projects).
+Data, journalism, frontend & a little whimsy. Check out [my projects](https://ethanhuang.me/projects).
+
+Political science taught me that every dataset is somebody's decision and some form of power.
