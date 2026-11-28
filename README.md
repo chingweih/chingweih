@@ -7,5 +7,5 @@ Political science taught me that every dataset is somebody's decision and some f
 ---
 
 <a href="https://ismap.ethanhuang.me/tic-tac-toe">
-  <img src="https://ismap.ethanhuang.me/tic-tac-toe" width="593" height="300" alt="Tic-tac-toe board. Click an empty square to play." ismap>
+  <img src="https://ismap.ethanhuang.me/tic-tac-toe.svg" width="593" height="300" alt="Tic-tac-toe board" ismap>
 </a>
